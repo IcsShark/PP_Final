@@ -36,9 +36,11 @@ bash scripts/fetch-datasets.sh              # 下載 raw 圖檔、驗證 md5
                                               並放到 $PP_DATA_DIR/raw/
 bash scripts/convert-all.sh                 # build bin/convert、將 raw 圖檔轉成 CSR
                                               並放到 $PP_DATA_DIR/csr/
+bash scripts/gen-synthetic.sh               # 用 bin/gen 產生合成圖 kron23 / urand23 / grid2896
+                                              並放到 $PP_DATA_DIR/csr/
 ```
 
-`$PP_DATA_DIR`：沒設定這個環境變數時，預設放在 repo 內的 `datasets/raw`、`datasets/csr`（均已加進 `.gitignore`）。
+`$PP_DATA_DIR`：沒設定這個環境變數時，預設放在 repo 內的 `datasets/raw`、`datasets/csr`（均已加進 `.gitignore`）。`gen-synthetic.sh` 例外，執行前必須先設定 `PP_DATA_DIR`。
 
 ## Run
 
