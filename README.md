@@ -1,5 +1,11 @@
-# PP_Final
+# Research on the Δ-Stepping Algorithm
 
+> 2026 交大平行程式設計 Final Project
+> 開課教授：游逸平
+
+研究 Δ-Stepping 演算法（平行化的最短路徑演算法），並探討 Δ 在不同形狀的圖下對 performance 的影響，以及其他一系列問題。
+
+簡報連結：https://hackmd.io/@penguin71630/pp-final
 
 ## 進度
 
