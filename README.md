@@ -12,7 +12,8 @@
 - [x] 演算法實作與正確性測試（seq / OpenMP、light/heavy、stale filter）
 - [x] 資料集下載與轉換（road: NY / CTR / USA，social: LJ / OK，synthetic: grid2896 / kron23 / urand23）
 - [x] 實驗（proposal 的 Q1–Q4）
-- [x] GAPBS baseline（結果在 `exp/e4-gapbs` branch 的 `results/e4_gapbs/`）
+- [x] load imbalance 分析（`results/e3_imbalance/`）
+- [x] GAPBS baseline（`results/e4_gapbs/`）
 
 > Note: 在計中工作站上跑任何東西之前，記得 `module load pp`。
 
